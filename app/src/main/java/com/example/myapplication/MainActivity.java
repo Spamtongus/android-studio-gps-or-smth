@@ -80,7 +80,7 @@ public class MainActivity extends AppCompatActivity implements LocationListener 
     String bp;
     Location location;
     private Marker marker;
-    private static final String SMS_NUMBER = "730780774";
+    private static final String SMS_NUMBER = "";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
